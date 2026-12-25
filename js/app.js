@@ -35,9 +35,9 @@ const defaultContent = {
     "تنفيذ مشاريع تخدم المجتمع.",
     "التعلم المستمر ومواكبة أحدث التقنيات."
   ],
-  email: "khaledkhaled010104740@email.com",
+  email: "",
   phone: "+20 1010474002",
-  facebook: "https://www.facebook.com/share/19GdoNNczA/",
+  facebook: "https://www.facebook.com/profile.php?id=61579770338309",
   typingPhrases: [
     "Eng. Khaled Elgafarey",
     "مطور ويب وتطبيقات",
@@ -128,7 +128,7 @@ function applyContent() {
   }
 
   const emailLink = document.getElementById("emailLink");
-  if (emailLink) {
+  if (emailLink && content.email) {
     emailLink.textContent = content.email;
     emailLink.href = `mailto:${content.email}`;
   }
